@@ -1,5 +1,8 @@
 version: 2
 
+# without it the binary and archives default to the repo name (emma-cli-v2), breaking `bin.install "emma"`
+project_name: emma
+
 builds:
   - main: ./cmd/emma
     env:
@@ -31,7 +34,7 @@ brews:
       name: homebrew-tap
     homepage: https://github.com/emma-community/emma-cli-v2
     description: CLI for the emma cloud platform
-    license: Apache-2.0
+    license: MIT
     install: |
       bin.install "emma"
 
